@@ -1,0 +1,13 @@
+.spotify-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1db954;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.spotify-icon {
+  font-size: 28px;
+}
